@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1753790603166,
+      "tag": "0000_swift_maggott",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1758261188318,
+      "tag": "0001_exotic_ogun",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1758261404879,
+      "tag": "0002_petite_domino",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1758263239540,
+      "tag": "0003_narrow_shard",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1758263278898,
+      "tag": "0004_first_ares",
+      "breakpoints": true
+    }
+  ]
+}
